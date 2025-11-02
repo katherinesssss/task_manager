@@ -1,0 +1,2 @@
+C:/Users/Katherine/Desktop/task_manager/build/.cxx/debug/r19z596x/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Katherine/Desktop/task_manager/build/.cxx/debug/r19z596x/arm64-v8a/CMakeFiles/rebuild_cache.dir
